@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "comfyui": {
+      "command": "python",
+      "args": ["C:\\Users\\YOUR_USERNAME\\claude-comfyui-bridge\\mcp-server.py"],
+      "env": {
+        "COMFYUI_HOST": "127.0.0.1",
+        "COMFYUI_PORT": "8188"
+      }
+    }
+  }
+}

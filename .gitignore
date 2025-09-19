@@ -1,0 +1,32 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments  
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Test files
+test_*.py
+*_test.py
+
+# Local config overrides
+.env
+config.local.json
+
+# Generated files
+*.generated.*
+temp/
